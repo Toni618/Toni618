@@ -1,16 +1,65 @@
-## Hi there 👋
+# Hi, I'm Toni 👋
 
-<!--
-**Toni618/Toni618** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Software Developer | Python Developer | Machine Learning Enthusiast
 
-Here are some ideas to get you started:
+I build software products, intelligent applications, and modern web platforms using Python, Django, and Machine Learning.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🚀 About Me
+
+- 🐍 Python Developer
+- 🤖 Interested in Machine Learning and Artificial Intelligence
+- 🌐 Django & Full-Stack Web Development
+- 🧠 Exploring intelligent systems and data-driven applications
+- 💻 Building real-world software projects
+- 🐧 Linux enthusiast
+
+### 🛠️ Core Technologies
+
+**Programming & Development**
+- Python
+- JavaScript
+- HTML5
+- CSS3
+
+**Machine Learning & AI**
+- Machine Learning
+- Artificial Intelligence
+- Data Processing
+
+**Backend & Database**
+- Django
+- SQL
+- SQLite
+- PostgreSQL
+
+**Tools & Environment**
+- Git & GitHub
+- Linux
+- uv
+
+### 🌟 Featured Projects
+
+#### EDUVERSE
+A gamified educational platform designed to make learning interactive and engaging.
+
+- Backend: Python / Django
+- Frontend: HTML / CSS / JavaScript
+- Database: SQLite / PostgreSQL
+- AI-powered learning features
+
+🔗 **Live Website:** [Add your website URL here]
+
+🔒 **Source Code:** Private / Available upon request
+
+---
+
+### 📫 Connect With Me
+
+- GitHub: https://github.com/Toni618
+- email: danialmsj1@gmail.com
+
+---
+
+*Turning ideas into intelligent software.*
