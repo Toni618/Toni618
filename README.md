@@ -49,7 +49,7 @@ A gamified educational platform designed to make learning interactive and engagi
 - Database: SQLite / PostgreSQL
 - AI-powered learning features
 
-🔗 **Live Website:** [Add your website URL here]
+🔗 **Live Website:** [https://toni618.github.io/TONI-LAB/]
 
 🔒 **Source Code:** Private / Available upon request
 
